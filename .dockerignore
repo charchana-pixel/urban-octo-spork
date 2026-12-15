@@ -1,0 +1,13 @@
+# Allow-list: only what the backend image build needs is sent to Docker
+*
+!pom.xml
+!src/
+src/test/
+
+# Never send local secrets or data, even if they end up under src/
+**/.env
+**/.env.*
+**/*.key
+**/*.pem
+**/*.mv.db
+**/*.trace.db
